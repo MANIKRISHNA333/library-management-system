@@ -3,6 +3,9 @@
 ## 🚀 Overview
 This is a simple Library Management System built using Python and Object-Oriented Programming.
 
+## 📸 Project Preview
+![Library System](screenshot.png.png)
+
 ## 🧩 Features
 - Add books
 - Register users
